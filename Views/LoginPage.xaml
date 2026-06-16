@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SolarMonitor.Views.LoginPage"
+             Title="Login"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="{AppThemeBinding Light={StaticResource White}, Dark={StaticResource Black}}">
+
+    <VerticalStackLayout Spacing="25" Padding="30,0" VerticalOptions="Center">
+
+        <Image Source="dotnet_bot.png"
+               SemanticProperties.Description="Logo de la aplicación"
+               HeightRequest="150"
+               HorizontalOptions="Center" />
+
+        <Label Text="Solar Monitor"
+               FontSize="32"
+               FontAttributes="Bold"
+               HorizontalOptions="Center" />
+
+        <Label Text="Inicia sesión para continuar"
+               FontSize="16"
+               HorizontalOptions="Center" />
+
+        <Entry x:Name="UsernameEntry"
+               Placeholder="Usuario"
+               Text="admin"
+               ClearButtonVisibility="WhileEditing" />
+
+        <Entry x:Name="PasswordEntry"
+               Placeholder="Contraseña"
+               Text="admin123"
+               IsPassword="True"
+               ClearButtonVisibility="WhileEditing" />
+
+        <Button Text="Ingresar"
+                Clicked="OnLoginClicked"
+                HorizontalOptions="Fill" />
+                
+        <Label x:Name="ErrorLabel"
+               TextColor="Red"
+               IsVisible="False"
+               HorizontalOptions="Center" />
+
+    </VerticalStackLayout>
+</ContentPage>

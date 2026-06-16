@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SolarMonitor.Views.TipsPage"
+             Title="Recomendaciones">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="20">
+            <Label Text="Consejos para el Cuidado del Sol" FontSize="22" FontAttributes="Bold" HorizontalOptions="Center" />
+
+            <Frame BorderColor="LightGray" CornerRadius="10" Padding="15">
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="UV 1-2 (Bajo)" FontAttributes="Bold" />
+                    <Label Text="Puede permanecer en el exterior sin riesgo. Use gafas de sol en días brillantes." />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BorderColor="Yellow" CornerRadius="10" Padding="15">
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="UV 3-5 (Moderado)" FontAttributes="Bold" />
+                    <Label Text="Manténgase a la sombra durante las horas centrales. Use protector solar SPF 30+, camisa y sombrero." />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BorderColor="Orange" CornerRadius="10" Padding="15">
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="UV 6-7 (Alto)" FontAttributes="Bold" />
+                    <Label Text="¡Protección necesaria! Reduzca el tiempo al sol entre 10 a.m. y 4 p.m." />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BorderColor="Red" CornerRadius="10" Padding="15">
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="UV 8-10 (Muy Alto) / 11+ (Extremo)" FontAttributes="Bold" />
+                    <Label Text="¡Precaución extrema! Evite salir. Riesgo de quemaduras severas en pocos minutos." />
+                </VerticalStackLayout>
+            </Frame>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

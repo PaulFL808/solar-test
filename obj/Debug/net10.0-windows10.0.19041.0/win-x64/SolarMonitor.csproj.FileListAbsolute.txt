@@ -1,0 +1,12 @@
+C:\Users\Alumno\Desktop\solar\obj\Debug\net10.0-windows10.0.19041.0\win-x64\SolarMonitor.csproj.AssemblyReference.cache
+C:\Users\Alumno\Desktop\solar\obj\Debug\net10.0-windows10.0.19041.0\win-x64\mauiimage.inputs
+C:\Users\Alumno\Desktop\solar\obj\Debug\net10.0-windows10.0.19041.0\win-x64\mauifont.inputs
+C:\Users\Alumno\Desktop\solar\obj\Debug\net10.0-windows10.0.19041.0\win-x64\mauisplash.inputs
+C:\Users\Alumno\Desktop\solar\obj\Debug\net10.0-windows10.0.19041.0\win-x64\mauimanifest.stamp
+C:\Users\Alumno\Desktop\solar\obj\Debug\net10.0-windows10.0.19041.0\win-x64\Platforms\Windows\App.g.i.cs
+C:\Users\Alumno\Desktop\solar\obj\Debug\net10.0-windows10.0.19041.0\win-x64\Platforms\Windows\App.g.cs
+C:\Users\Alumno\Desktop\solar\obj\Debug\net10.0-windows10.0.19041.0\win-x64\XamlTypeInfo.g.cs
+C:\Users\Alumno\Desktop\solar\obj\Debug\net10.0-windows10.0.19041.0\win-x64\Platforms\Windows\App.xaml
+C:\Users\Alumno\Desktop\solar\obj\Debug\net10.0-windows10.0.19041.0\win-x64\Platforms\Windows\App.xbf
+C:\Users\Alumno\Desktop\solar\obj\Debug\net10.0-windows10.0.19041.0\win-x64\XamlSaveStateFile.xml
+C:\Users\Alumno\Desktop\solar\obj\Debug\net10.0-windows10.0.19041.0\win-x64\SolarMonitor.GeneratedMSBuildEditorConfig.editorconfig

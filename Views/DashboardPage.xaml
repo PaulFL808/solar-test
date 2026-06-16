@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SolarMonitor.Views.DashboardPage"
+             Title="Dashboard">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="25" Padding="30,0" VerticalOptions="Center">
+
+            <Label x:Name="LocationLabel"
+                   Text="Ubicando..."
+                   FontSize="18"
+                   HorizontalOptions="Center" />
+
+            <Frame x:Name="UvFrame"
+                   CornerRadius="10"
+                   Padding="20"
+                   BackgroundColor="LightGray"
+                   HasShadow="True">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Índice UV" FontSize="16" HorizontalOptions="Center" />
+                    <Label x:Name="UvIndexLabel" Text="--" FontSize="48" FontAttributes="Bold" HorizontalOptions="Center" />
+                    <Label x:Name="UvRiskLabel" Text="Cargando..." FontSize="16" HorizontalOptions="Center" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame CornerRadius="10"
+                   Padding="20"
+                   BackgroundColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}"
+                   HasShadow="True">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Clima Actual" TextColor="White" FontSize="16" HorizontalOptions="Center" />
+                    <Label x:Name="WeatherTempLabel" Text="-- °C" TextColor="White" FontSize="32" FontAttributes="Bold" HorizontalOptions="Center" />
+                    <Label x:Name="WeatherDescLabel" Text="Cargando..." TextColor="White" FontSize="16" HorizontalOptions="Center" />
+                </VerticalStackLayout>
+            </Frame>
+            
+            <Button Text="Actualizar"
+                    Clicked="OnRefreshClicked"
+                    HorizontalOptions="Center" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
